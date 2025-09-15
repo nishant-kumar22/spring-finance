@@ -1,0 +1,13 @@
+spring.application.name=expense-tracker
+
+# MongoDB Configuration
+# Replace with your MongoDB Atlas connection string
+spring.data.mongodb.uri=mongodb+srv://YOUR_USERNAME:YOUR_PASSWORD@YOUR_CLUSTER.mongodb.net/YOUR_DATABASE?retryWrites=true&w=majority
+
+# JWT Configuration
+# Replace with your own secure secret key (at least 256 bits)
+app.jwtSecret=YOUR_JWT_SECRET_KEY_HERE
+app.jwtExpirationMs=86400000
+
+# Server Configuration (optional)
+# server.port=8080
